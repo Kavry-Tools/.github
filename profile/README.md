@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="wordmark-dark.svg" />
-    <img src="wordmark-light.svg" width="220" alt="kavry" />
+    <img src="wordmark-light.svg" width="300" alt="kavry" />
   </picture>
 </p>
 
