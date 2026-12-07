@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="logo.svg" width="80" alt="Kavry" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="wordmark-dark.svg" />
+    <img src="wordmark-light.svg" width="220" alt="kavry" />
+  </picture>
 </p>
-
-<h1 align="center">Kavry</h1>
 
 <p align="center">Ferramentas para desenvolvedores e times de dados.</p>
 
