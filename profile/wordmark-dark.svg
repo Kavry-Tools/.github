@@ -1,3 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="300" height="100">
-  <text x="150" y="70" text-anchor="middle" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="72" font-weight="600" letter-spacing="-2" fill="#FFFFFF">kavry</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120" width="400" height="120">
+  <g transform="translate(4 4) scale(0.95)">
+    <path d="M50 3 L96 17 V55 C96 88 76 107 50 117 C24 107 4 88 4 55 V17 Z" fill="#9F1239"/>
+    <g fill="#FFFFFF"><rect x="30" y="32" width="12" height="56"/><polygon points="42,68 59,49 74,49 55,69 75,88 59,88 42,73"/></g>
+  </g>
+  <text x="118" y="86" font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="86" font-weight="700" letter-spacing="-3" fill="#FFFFFF">kavry</text>
 </svg>
