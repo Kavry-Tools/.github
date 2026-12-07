@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" width="96" alt="Kavry" />
+  <img src="logo.svg" width="80" alt="Kavry" />
 </p>
 
 <h1 align="center">Kavry</h1>
